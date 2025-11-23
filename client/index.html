@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace de Arte Digital - Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 0;
+        }
+        .feature-card {
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .security-badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px 20px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="bi bi-palette"></i> Marketplace Arte Digital
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/marketplace">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/login">Iniciar Sesión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/register">Registrarse</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container text-center">
+            <h1 class="display-3 mb-4">Marketplace de Arte Digital Seguro</h1>
+            <p class="lead mb-4">Compra y vende arte digital con la máxima seguridad criptográfica</p>
+            <div class="mb-4">
+                <span class="security-badge"><i class="bi bi-shield-check"></i> Cifrado AES-256</span>
+                <span class="security-badge"><i class="bi bi-fingerprint"></i> Firma Digital RSA</span>
+                <span class="security-badge"><i class="bi bi-lock"></i> Comunicación Híbrida</span>
+                <span class="security-badge"><i class="bi bi-key"></i> Login Seguro (bcrypt)</span>
+            </div>
+            <a href="/marketplace" class="btn btn-light btn-lg me-2">Explorar Marketplace</a>
+            <a href="/register" class="btn btn-outline-light btn-lg">Registrarse</a>
+        </div>
+    </section>
+
+    <!-- Capas de Seguridad -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">4 Capas de Seguridad Criptográfica</h2>
+            <div class="row g-4">
+                <!-- Capa 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card feature-card shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="mb-3">
+                                <i class="bi bi-key-fill text-primary" style="font-size: 3rem;"></i>
+                            </div>
+                            <h5 class="card-title">Login Seguro</h5>
+                            <p class="card-text">Contraseñas hasheadas con bcrypt (10 rounds). Nunca se almacenan en texto plano.</p>
+                            <span class="badge bg-primary">Capa 1</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Capa 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card feature-card shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="mb-3">
+                                <i class="bi bi-database-lock text-success" style="font-size: 3rem;"></i>
+                            </div>
+                            <h5 class="card-title">Datos en Reposo</h5>
+                            <p class="card-text">Datos bancarios y archivos cifrados con AES-256-CBC con IV único.</p>
+                            <span class="badge bg-success">Capa 2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Capa 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card feature-card shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="mb-3">
+                                <i class="bi bi-shield-check text-warning" style="font-size: 3rem;"></i>
+                            </div>
+                            <h5 class="card-title">Firma Digital</h5>
+                            <p class="card-text">Certificados de propiedad firmados con RSA-2048 para no repudio.</p>
+                            <span class="badge bg-warning">Capa 3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Capa 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card feature-card shadow-sm border-0">
+                        <div class="card-body text-center p-4">
+                            <div class="mb-3">
+                                <i class="bi bi-shield-lock text-danger" style="font-size: 3rem;"></i>
+                            </div>
+                            <h5 class="card-title">Cifrado Híbrido</h5>
+                            <p class="card-text">Comunicación protegida con RSA + AES (Defense in Depth).</p>
+                            <span class="badge bg-danger">Capa 4</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">¿Cómo funciona?</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="text-primary mb-3">1. Registro Seguro</h3>
+                            <p>Regístrate como comprador o vendedor. Las contraseñas se hashean con bcrypt antes de almacenarse. Los vendedores obtienen automáticamente un par de llaves RSA.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="text-success mb-3">2. Publicar o Comprar</h3>
+                            <p>Los vendedores publican obras de arte. Los compradores exploran el marketplace y adquieren derechos de imágenes de alta resolución.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="text-warning mb-3">3. Transferencia Segura</h3>
+                            <p>Todos los datos sensibles se cifran. Se genera un certificado digital firmado como prueba de propiedad.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h2 class="mb-4">¿Listo para empezar?</h2>
+            <p class="lead mb-4">Únete a nuestro marketplace seguro de arte digital</p>
+            <a href="/register" class="btn btn-light btn-lg">Crear Cuenta Ahora</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-2">© 2024 Marketplace de Arte Digital - Proyecto de Seguridad</p>
+            <p class="mb-0"><strong>Equipo 7:</strong> Brandon Efren Venegas Olvera</p>
+            <p class="mb-0 small">Implementación de 4 capas de seguridad criptográfica</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
